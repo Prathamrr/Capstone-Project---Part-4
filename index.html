@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Snapshot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🚀 Space Snapshot</h1>
+</header>
+
+<main class="layout">
+
+  <section class="main-view">
+    <form id="searchForm">
+      <input type="date" id="dateInput" required>
+      <button type="submit">View</button>
+    </form>
+
+    <div id="displayArea">
+      <p class="placeholder">Loading image...</p>
+    </div>
+  </section>
+
+  <aside class="sidebar">
+    <h2>Saved</h2>
+    <div id="savedList"></div>
+  </aside>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
